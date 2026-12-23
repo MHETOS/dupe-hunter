@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dupe-hunter"
+version = "1.0.0"
+description = "Find duplicate files by size + hash and print a dry-run report. Never deletes."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "WAHBI Mohamed Amine" }]
+keywords = ["duplicate-files", "cli", "sha256", "cleanup"]
+
+[project.scripts]
+dupe-hunter = "dupe_hunter.cli:main"
+
+[tool.setuptools]
+packages = ["dupe_hunter"]
